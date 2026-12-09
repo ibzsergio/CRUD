@@ -29,6 +29,9 @@ def guardar():
     messagebox.showinfo("TEST", "Guardado")
     consultar()
 
+#Rodirgo Gasca Castillo
+
+
 def consultar():
     con = conectar()
     cur = con.cursor()
