@@ -30,6 +30,7 @@ def guardar():
     consultar()
 
 #Rodirgo Gasca Castillo
+#Jonathan Zareth Retana Montiel
 
 
 def consultar():
