@@ -69,6 +69,7 @@ def eliminar():
     consultar()
 #Natalia Isabella Muciño Encino
 #Eik Ramirez Montoya
+#maya mejia de la luz
 
 ventana = tk.Tk()
 ventana.title("TEST")
