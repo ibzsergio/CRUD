@@ -55,7 +55,7 @@ def actualizar():
     con.close()
     messagebox.showinfo("TEST", "Actualizado")
     consultar()
-
+#Mariana Itzel Romero Morales
 def eliminar():
     con = conectar()
     cur = con.cursor()
@@ -65,6 +65,7 @@ def eliminar():
     con.close()
     messagebox.showinfo("TEST", "Eliminado")
     consultar()
+    
 
 ventana = tk.Tk()
 ventana.title("TEST")
