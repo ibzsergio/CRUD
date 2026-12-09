@@ -31,6 +31,7 @@ def guardar():
 
 #Rodirgo Gasca Castillo
 #Jonathan Zareth Retana Montiel
+#Erik Jaimes Garcia
 
 
 def consultar():
