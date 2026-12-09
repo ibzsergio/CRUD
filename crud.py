@@ -65,7 +65,7 @@ def eliminar():
     con.close()
     messagebox.showinfo("TEST", "Eliminado")
     consultar()
-    
+#Natalia Isabella Muciño Encino
 
 ventana = tk.Tk()
 ventana.title("TEST")
