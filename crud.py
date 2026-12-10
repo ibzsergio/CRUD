@@ -79,6 +79,8 @@ ventana.title("TEST")
 tk.Label(ventana, text="Id").grid(row=0, column=0, padx=6, pady=4)
 id_registro = tk.Entry(ventana)
 id_registro.grid(row=0, column=1, padx=6, pady=4)
+#Natalia Isabella Muciño Encino
+
 tk.Label(ventana, text="Nombre").grid(row=1, column=0, padx=6, pady=4)
 nombre = tk.Entry(ventana)
 nombre.grid(row=1, column=1, padx=6, pady=4)
