@@ -75,6 +75,7 @@ def eliminar():
 
 ventana = tk.Tk()
 ventana.title("TEST")
+#Landon Oswaldo Martinez Caña 
 tk.Label(ventana, text="Id").grid(row=0, column=0, padx=6, pady=4)
 id_registro = tk.Entry(ventana)
 id_registro.grid(row=0, column=1, padx=6, pady=4)
